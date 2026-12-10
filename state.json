@@ -118,6 +118,9 @@
     "https://blog.jetbrains.com/?post_type=kotlin&p=764927",
     "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
     "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
-    "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api"
+    "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+    "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
+    "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
+    "https://blog.jetbrains.com/?post_type=kotlin&p=766685"
   ]
 }
